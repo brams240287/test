@@ -1,12 +1,9 @@
-# Bootstrap inputs (created/updated by the bootstrap workflow)
 team:
-  namespace: "CHANGE_ME"
-  name: "CHANGE_ME" # Human-friendly team name, e.g. "Backend"
+  namespace: "app-gateway"
+  name: "app-gateway"
 app:
-  name: "CHANGE_ME" # e.g. "checkout"
+  name: "123456"
 platform:
-  policyProfile: "standard" # baseline|standard|restricted
+  policyProfile: "standard"
   environments:
     - dev
-    - staging
-    - prod

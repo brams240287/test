@@ -1,0 +1,12 @@
+apiVersion: azure.platform.io/v1alpha1
+kind: VirtualNetwork
+metadata:
+  name: dev-123456-vnet
+  namespace: app-gateway
+spec:
+  parameters:
+    location: eastus
+  compositionSelector:
+    matchLabels:
+      provider: azure
+      environment: dev
