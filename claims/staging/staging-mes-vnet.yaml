@@ -1,0 +1,12 @@
+apiVersion: azure.platform.io/v1alpha1
+kind: VirtualNetwork
+metadata:
+  name: staging-mes-vnet
+  namespace: kodak-sso
+spec:
+  parameters:
+    location: eastus
+  compositionSelector:
+    matchLabels:
+      provider: azure
+      environment: staging
